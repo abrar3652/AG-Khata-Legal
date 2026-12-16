@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Official Privacy Policy for AG Book (com.hisabkhata.khata_app), an offline-first business credit ledger and trade management application." />
+  <title>Privacy Policy — AG Book</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-callout: #ecfdf5;
+      --border-subtle: #e2e8f0;
+      --border-callout: #a7f3d0;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --accent-navy: #0f172a;
+      --accent-emerald: #059669;
+      --accent-link: #0369a1;
+      --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.05), 0 8px 24px rgba(15, 23, 42, 0.04);
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-page: #0b1120;
+        --bg-surface: #111827;
+        --bg-subtle: #1e293b;
+        --bg-callout: rgba(5, 150, 105, 0.12);
+        --border-subtle: #1f2937;
+        --border-callout: rgba(16, 185, 129, 0.35);
+        --text-primary: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --accent-navy: #1e293b;
+        --accent-emerald: #34d399;
+        --accent-link: #38bdf8;
+        --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.25);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.72;
+      color: var(--text-secondary);
+      background-color: var(--bg-page);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      background-color: #0f172a;
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 17px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 7px 14px;
+      border-radius: 8px;
+      color: #cbd5e1;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+    }
+
+    .nav-links a.active {
+      background-color: rgba(16, 185, 129, 0.18);
+      color: #6ee7b7;
+      font-weight: 600;
+    }
+
+    .hero {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 40px 24px 20px;
+    }
+
+    .doc-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-emerald);
+      background-color: var(--bg-callout);
+      border: 1px solid var(--border-callout);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1.page-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin: 0 0 12px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .meta-row strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .layout {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 16px 24px 64px;
+      display: grid;
+      grid-template-columns: 250px minmax(0, 1fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .toc-card {
+      position: sticky;
+      top: 24px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .toc-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted);
+      margin: 0 0 12px;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .toc-list a {
+      display: block;
+      text-decoration: none;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--text-secondary);
+      padding: 5px 8px;
+      border-radius: 6px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .toc-list a:hover {
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+    }
+
+    .content-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 36px 40px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .summary-box {
+      background-color: var(--bg-callout);
+      border: 1px solid var(--border-callout);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-bottom: 30px;
+    }
+
+    .summary-box h2 {
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent-emerald);
+      margin: 0 0 6px;
+    }
+
+    .summary-box p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-primary);
+    }
+
+    section {
+      scroll-margin-top: 24px;
+    }
+
+    section+section {
+      margin-top: 30px;
+      padding-top: 26px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text-primary);
+      margin: 0 0 12px;
+    }
+
+    h3 {
+      font-family: var(--font-sans);
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin: 18px 0 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text-primary);
+    }
+
+    .data-table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+
+    th {
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .contact-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-top: 12px;
+      font-size: 14.5px;
+    }
+
+    .contact-box a {
+      color: var(--accent-link);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    .placeholder {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background-color: rgba(100, 116, 139, 0.14);
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: var(--text-primary);
+    }
+
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      background-color: var(--bg-surface);
+      padding: 24px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    footer a {
+      color: var(--accent-link);
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .toc-card {
+        position: static;
+      }
+
+      .toc-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+
+      .topbar-inner,
+      .hero,
+      .layout {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      .content-card {
+        padding: 24px 20px;
+      }
+
+      .hero {
+        padding-top: 28px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 12pt;
+      }
+
+      .topbar,
+      .toc-card,
+      footer {
+        display: none;
+      }
+
+      .layout {
+        display: block;
+        padding: 0;
+      }
+
+      .content-card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../">
+        <span class="brand-mark" aria-hidden="true">AG</span>
+        <span class="brand-text">
+          <span class="brand-name">AG Book</span>
+          <span class="brand-sub">Offline Credit Ledger &amp; Trade Manager</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Legal documents">
+        <a href="./" class="active" aria-current="page">Privacy Policy</a>
+        <a href="../terms-of-service/">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="doc-badge">Official Legal Notice</div>
+    <h1 class="page-title">Privacy Policy</h1>
+    <div class="meta-row">
+      <span><strong>Application:</strong> AG Book (<code>com.hisabkhata.khata_app</code>)</span>
+      <span><strong>Effective Date:</strong> December 16, 2026</span>
+      <span><strong>Last Updated:</strong> December 16, 2026</span>
+    </div>
+  </div>
+
+  <main class="layout">
+    <aside class="toc-card" aria-label="Table of Contents">
+      <h2 class="toc-title">On This Page</h2>
+      <ul class="toc-list">
+        <li><a href="#overview">1. Overview &amp; Core Principle</a></li>
+        <li><a href="#data-collection">2. Information We Do Not Collect</a></li>
+        <li><a href="#local-storage">3. Local On-Device Storage</a></li>
+        <li><a href="#permissions">4. App Permissions &amp; Services</a></li>
+        <li><a href="#sharing">5. User-Initiated Sharing</a></li>
+        <li><a href="#retention">6. Data Security &amp; Deletion</a></li>
+        <li><a href="#children">7. Children's Privacy</a></li>
+        <li><a href="#future-updates">8. Future Cloud Features &amp; Changes</a></li>
+        <li><a href="#contact">9. Contact Us</a></li>
+      </ul>
+    </aside>
+
+    <article class="content-card">
+      <div class="summary-box">
+        <h2>Plain-Language Summary</h2>
+        <p>
+          <strong>AG Book</strong> is an offline-first ledger application. Your ledgers, party contacts, deal amounts,
+          and PDF statements stay privately on your device. We do not require an account, do not run analytics or
+          third-party advertisements, and do not collect, sell, or upload your financial records to any external server.
+        </p>
+      </div>
+
+      <section id="overview">
+        <h2>1. Overview &amp; Core Principle</h2>
+        <p>
+          This Privacy Policy describes how <span class="placeholder">A-Tech Studios</span> ("we",
+          "our", or "us") handles information in connection with the <strong>AG Book</strong> mobile and desktop
+          application (Google Play package ID: <code>com.hisabkhata.khata_app</code>, the "App").
+        </p>
+        <p>
+          We designed AG Book so that traders, shopkeepers, and businesses retain full custody of their financial
+          records without needing to transmit sensitive party balances over the internet.
+        </p>
+      </section>
+
+      <section id="data-collection">
+        <h2>2. Information We Do Not Collect</h2>
+        <p>In Version 1.0 of the App, we operate with zero user-data collection on developer servers:</p>
+        <ul>
+          <li><strong>No Account Registration:</strong> We do not ask for your name, email address, password, or phone
+            number to use the App.</li>
+          <li><strong>No Cloud Upload of Ledger Data:</strong> Your Khata books, party names, phone numbers, transaction
+            histories, Mandi calculations, After Report adjustments, and payment records are never uploaded to our
+            servers.</li>
+          <li><strong>No Analytics or Crash Tracking SDKs:</strong> We do not embed third-party behavioral analytics,
+            tracking pixels, or device fingerprinting libraries.</li>
+          <li><strong>No Advertising SDKs:</strong> Version 1.0 contains no advertisements and does not share
+            identifiers with ad networks.</li>
+        </ul>
+      </section>
+
+      <section id="local-storage">
+        <h2>3. Local On-Device Storage</h2>
+        <p>
+          All business data you enter into AG Book — including ledger books, customer/supplier party names, optional
+          phone numbers and notes, deal entries, split payments, due dates, and your language/theme preferences — is
+          stored exclusively in a local SQLite database inside the App's private sandbox storage on your device.
+        </p>
+        <p>
+          To protect your local data against corruption or accidental loss during app upgrades, the App also maintains
+          local crash-resilient database journals and automatic pre-upgrade database snapshots inside your device's
+          private application directory.
+        </p>
+      </section>
+
+      <section id="permissions">
+        <h2>4. App Permissions &amp; Platform Services</h2>
+        <p>
+          The App requests only limited system permissions strictly necessary for its features:
+        </p>
+        <div class="data-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission / Service</th>
+                <th>Purpose</th>
+                <th>Data Leaves Device?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Notifications &amp; Boot Receiver</strong><br />(<code>POST_NOTIFICATIONS</code>,
+                  <code>RECEIVE_BOOT_COMPLETED</code>)
+                </td>
+                <td>Schedules and restores local payment due-date reminders on your device at your chosen reminder time.
+                </td>
+                <td>No. All reminder scheduling happens locally on your device.</td>
+              </tr>
+              <tr>
+                <td><strong>Network Access &amp; Google Play In-App Updates</strong><br />(<code>INTERNET</code>, Google
+                  Play Core)</td>
+                <td>Allows the App to query Google Play Services when you are online to check whether a newer critical
+                  version of the App is available and enforce update readiness.</td>
+                <td>Only standard Google Play version check requests handled by Google Play Services. Your Khata ledger
+                  data is never transmitted.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Google Play Services operates under <a href="https://policies.google.com/privacy" target="_blank"
+            rel="noopener noreferrer">Google's Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section id="sharing">
+        <h2>5. User-Initiated Sharing &amp; External Actions</h2>
+        <p>
+          AG Book lets you intentionally initiate actions with outside apps when you tap specific buttons:
+        </p>
+        <ul>
+          <li><strong>PDF Statements &amp; Receipt Images:</strong> Generating a PDF statement or PNG receipt happens
+            100% offline on your device. Files are only shared with WhatsApp, email, printers, or other apps when you
+            explicitly choose to share them through your device's system share sheet.</li>
+          <li><strong>Direct Call &amp; WhatsApp Shortcuts:</strong> Tapping Call or WhatsApp for a party opens your
+            device's phone dialer or WhatsApp using the phone number you entered for that party.</li>
+        </ul>
+      </section>
+
+      <section id="retention">
+        <h2>6. Data Security &amp; Deletion</h2>
+        <ul>
+          <li><strong>Device Backup Restriction:</strong> Unencrypted automatic system cloud backup is
+            disabled/restricted where configured so your private ledger database is not exposed unintentionally.</li>
+          <li><strong>How to Delete Your Data:</strong> Because all records reside locally on your device, you can
+            delete individual entries, deals, parties, or books inside the App at any time, or permanently erase all
+            local app data by clearing the App's storage in your device Settings or uninstalling the App.</li>
+          <li><strong>Exported Files:</strong> Any PDFs or receipt images you export or share to third-party apps (such
+            as WhatsApp or Downloads) remain governed by your device storage and those third-party services.</li>
+        </ul>
+      </section>
+
+      <section id="children">
+        <h2>7. Children's Privacy</h2>
+        <p>
+          AG Book is a business accounting and trade ledger tool intended for commercial and adult bookkeeping use. It
+          is not directed to children under the age of 13 (or the minimum digital consent age in your jurisdiction), and
+          we do not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section id="future-updates">
+        <h2>8. Future Cloud Features &amp; Changes to This Policy</h2>
+        <p>
+          In future versions of AG Book, we may introduce optional features such as user accounts, encrypted cloud
+          backup, multi-device synchronization, subscriptions, or advertisements. Before any feature that collects,
+          stores, or transmits personal or ledger data online is activated for users, we will update this Privacy
+          Policy, clearly notify users in-app, and update our Google Play Data Safety disclosures accordingly.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>9. Contact Us</h2>
+        <p>
+          If you have any questions, privacy inquiries, or requests regarding this Privacy Policy or AG Book, please
+          contact us:
+        </p>
+        <div class="contact-box">
+          <strong>Developer / Business Name:</strong> <span class="placeholder">A-Tech Studios</span><br />
+          <strong>Support Email:</strong> <a href="mailto:support@yourdomain.com"><span
+              class="placeholder">[support@yourdomain.com]</span></a><br />
+          <strong>Application ID:</strong> <code>com.hisabkhata.khata_app</code>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 AG Book. All rights reserved.</span>
+    <span aria-hidden="true">&middot;</span>
+    <a href="./">Privacy Policy</a>
+    <a href="../terms-of-service/">Terms of Service</a>
+  </footer>
+</body>
+
+</html>

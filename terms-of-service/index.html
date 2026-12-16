@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Official Terms of Service for AG Book (com.hisabkhata.khata_app), an offline-first business credit ledger and trade management application." />
+  <title>Terms of Service — AG Book</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-callout: #fffbeb;
+      --border-subtle: #e2e8f0;
+      --border-callout: #fde68a;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --accent-navy: #0f172a;
+      --accent-emerald: #059669;
+      --accent-amber: #b45309;
+      --accent-link: #0369a1;
+      --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.05), 0 8px 24px rgba(15, 23, 42, 0.04);
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-page: #0b1120;
+        --bg-surface: #111827;
+        --bg-subtle: #1e293b;
+        --bg-callout: rgba(245, 158, 11, 0.12);
+        --border-subtle: #1f2937;
+        --border-callout: rgba(245, 158, 11, 0.35);
+        --text-primary: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --accent-navy: #1e293b;
+        --accent-emerald: #34d399;
+        --accent-amber: #fbbf24;
+        --accent-link: #38bdf8;
+        --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.25);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.72;
+      color: var(--text-secondary);
+      background-color: var(--bg-page);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      background-color: #0f172a;
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 17px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 7px 14px;
+      border-radius: 8px;
+      color: #cbd5e1;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+    }
+
+    .nav-links a.active {
+      background-color: rgba(16, 185, 129, 0.18);
+      color: #6ee7b7;
+      font-weight: 600;
+    }
+
+    .hero {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 40px 24px 20px;
+    }
+
+    .doc-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-emerald);
+      background-color: rgba(5, 150, 105, 0.1);
+      border: 1px solid rgba(5, 150, 105, 0.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1.page-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin: 0 0 12px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .meta-row strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .layout {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 16px 24px 64px;
+      display: grid;
+      grid-template-columns: 250px minmax(0, 1fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .toc-card {
+      position: sticky;
+      top: 24px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .toc-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted);
+      margin: 0 0 12px;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .toc-list a {
+      display: block;
+      text-decoration: none;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--text-secondary);
+      padding: 5px 8px;
+      border-radius: 6px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .toc-list a:hover {
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+    }
+
+    .content-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 36px 40px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .notice-box {
+      background-color: var(--bg-callout);
+      border: 1px solid var(--border-callout);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-bottom: 30px;
+    }
+
+    .notice-box h2 {
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent-amber);
+      margin: 0 0 6px;
+    }
+
+    .notice-box p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-primary);
+    }
+
+    section {
+      scroll-margin-top: 24px;
+    }
+
+    section+section {
+      margin-top: 30px;
+      padding-top: 26px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text-primary);
+      margin: 0 0 12px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text-primary);
+    }
+
+    .contact-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-top: 12px;
+      font-size: 14.5px;
+    }
+
+    .contact-box a {
+      color: var(--accent-link);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    .placeholder {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background-color: rgba(100, 116, 139, 0.14);
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: var(--text-primary);
+    }
+
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      background-color: var(--bg-surface);
+      padding: 24px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    footer a {
+      color: var(--accent-link);
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .toc-card {
+        position: static;
+      }
+
+      .toc-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+
+      .topbar-inner,
+      .hero,
+      .layout {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      .content-card {
+        padding: 24px 20px;
+      }
+
+      .hero {
+        padding-top: 28px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 12pt;
+      }
+
+      .topbar,
+      .toc-card,
+      footer {
+        display: none;
+      }
+
+      .layout {
+        display: block;
+        padding: 0;
+      }
+
+      .content-card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../">
+        <span class="brand-mark" aria-hidden="true">AG</span>
+        <span class="brand-text">
+          <span class="brand-name">AG Book</span>
+          <span class="brand-sub">Offline Credit Ledger &amp; Trade Manager</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Legal documents">
+        <a href="../privacy-policy/">Privacy Policy</a>
+        <a href="./" class="active" aria-current="page">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="doc-badge">Official Agreement</div>
+    <h1 class="page-title">Terms of Service</h1>
+    <div class="meta-row">
+      <span><strong>Application:</strong> AG Book (<code>com.hisabkhata.khata_app</code>)</span>
+      <span><strong>Effective Date:</strong> December 16, 2026</span>
+      <span><strong>Last Updated:</strong> December 16, 2026</span>
+    </div>
+  </div>
+
+  <main class="layout">
+    <aside class="toc-card" aria-label="Table of Contents">
+      <h2 class="toc-title">On This Page</h2>
+      <ul class="toc-list">
+        <li><a href="#acceptance">1. Acceptance of Terms</a></li>
+        <li><a href="#license">2. License &amp; Permitted Use</a></li>
+        <li><a href="#financial-disclaimer">3. Bookkeeping &amp; Calculation Disclaimer</a></li>
+        <li><a href="#backups">4. Local Data &amp; Backup Responsibility</a></li>
+        <li><a href="#updates">5. Software Updates &amp; 24-Hour Policy</a></li>
+        <li><a href="#ip">6. Intellectual Property</a></li>
+        <li><a href="#warranty">7. Disclaimer of Warranties</a></li>
+        <li><a href="#liability">8. Limitation of Liability</a></li>
+        <li><a href="#changes">9. Changes &amp; Governing Law</a></li>
+        <li><a href="#contact">10. Contact Information</a></li>
+      </ul>
+    </aside>
+
+    <article class="content-card">
+      <div class="notice-box">
+        <h2>Important Notice Regarding Financial Records</h2>
+        <p>
+          <strong>AG Book</strong> is an offline digital ledger and calculation tool. It is not a bank, licensed
+          accounting firm, tax advisor, or payment processor. Always verify final invoice amounts, deductions, and
+          payment terms independently before settling commercial transactions.
+        </p>
+      </div>
+
+      <section id="acceptance">
+        <h2>1. Acceptance of Terms</h2>
+        <p>
+          By downloading, installing, or using <strong>AG Book</strong> (<code>com.hisabkhata.khata_app</code>, the
+          "App"), provided by <span class="placeholder">A-Tech Studios</span> ("we", "our", or "us"), you agree to be
+          bound by these Terms of Service and our <a href="../privacy-policy/">Privacy Policy</a>. If you do not agree
+          to these terms, do not install or use the App.
+        </p>
+      </section>
+
+      <section id="license">
+        <h2>2. License &amp; Permitted Use</h2>
+        <p>
+          Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable,
+          revocable license to install and use the App on compatible devices you own or control for lawful personal or
+          business ledger management.
+        </p>
+        <p>You agree not to:</p>
+        <ul>
+          <li>Copy, modify, decompile, reverse-engineer, or redistribute the App except as expressly permitted by
+            applicable law.</li>
+          <li>Use the App for any unlawful, fraudulent, or unauthorized financial activity.</li>
+          <li>Attempt to bypass security controls, update integrity checks, or licensing restrictions built into the
+            App.</li>
+        </ul>
+      </section>
+
+      <section id="financial-disclaimer">
+        <h2>3. Bookkeeping &amp; Calculation Disclaimer</h2>
+        <p>
+          The App provides configurable accounting helpers, including Trader and Sell/Purchase ledgers, Mandi deductions
+          (Brokerage, Kaat, Commission, Half Commission, Checkery), After Report adjustments (Quantity Loss, Returned,
+          Excess Loss), split payment allocations, PDF/image statements, and local due-date reminders.
+        </p>
+        <ul>
+          <li><strong>No Professional Advice:</strong> Nothing in the App constitutes legal, tax, audit, or financial
+            advice.</li>
+          <li><strong>Verification Duty:</strong> You are solely responsible for the accuracy of the figures you enter,
+            the deduction settings you select, and any statements or receipts you share with third parties.</li>
+          <li><strong>Reminder Limitations:</strong> Due-date notifications rely on your device's operating system,
+            battery optimization settings, and notification permissions; we do not guarantee uninterrupted delivery of
+            reminders.</li>
+        </ul>
+      </section>
+
+      <section id="backups">
+        <h2>4. Local Data &amp; Backup Responsibility</h2>
+        <p>
+          In Version 1.0, all ledger entries and preferences are stored locally on your device. Because we do not
+          operate remote servers storing your ledger data in this version:
+        </p>
+        <ul>
+          <li>You are solely responsible for maintaining physical security of your device and exporting copies of
+            important PDF statements or receipts as needed.</li>
+          <li>We cannot recover lost local data caused by device theft, hardware failure, operating system resets, or
+            manual app uninstallation.</li>
+        </ul>
+      </section>
+
+      <section id="updates">
+        <h2>5. Software Updates &amp; 24-Hour Update Policy</h2>
+        <p>
+          From time to time, we may release updates through Google Play to improve stability, protect data integrity
+          during database schema migrations, or introduce new features.
+        </p>
+        <p>
+          When an essential update is published on Google Play and detected while your device is online, the App may
+          display an update notice and provide a <strong>24-hour grace period</strong>. If the required update is not
+          installed within that 24-hour window, the App may temporarily restrict access until you update to the latest
+          compatible version via Google Play. Your local ledger records remain preserved on your device during this
+          period.
+        </p>
+      </section>
+
+      <section id="ip">
+        <h2>6. Intellectual Property</h2>
+        <p>
+          All rights, title, and interest in and to the App — including its software code, user interface design,
+          themes, icons, and documentation — belong exclusively to <span class="placeholder">A-Tech Studios</span>. You
+          retain full ownership of the business records and content you enter into the App.
+        </p>
+      </section>
+
+      <section id="warranty">
+        <h2>7. Disclaimer of Warranties</h2>
+        <p>
+          To the maximum extent permitted by applicable law, the App is provided on an <strong>"AS IS"</strong> and
+          <strong>"AS AVAILABLE"</strong> basis without warranties of any kind, whether express, implied, or statutory,
+          including implied warranties of merchantability, fitness for a particular purpose, accuracy, or
+          non-infringement.
+        </p>
+      </section>
+
+      <section id="liability">
+        <h2>8. Limitation of Liability</h2>
+        <p>
+          To the maximum extent permitted by applicable law, in no event shall <span class="placeholder">A-Tech
+            Studios</span> be liable for any indirect, incidental, special, consequential, or punitive damages, or any
+          loss of profits, business data, goodwill, or commercial disputes arising out of or related to your use of or
+          inability to use the App, even if advised of the possibility of such damages.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>9. Changes &amp; Governing Law</h2>
+        <p>
+          We may update these Terms of Service from time to time (for example, when introducing optional cloud backup,
+          user accounts, or paid subscriptions in future versions). Continued use of the App after updated Terms take
+          effect constitutes acceptance of the revised Terms.
+        </p>
+        <p>
+          These Terms are governed by and construed in accordance with the laws of <span
+            class="placeholder">Pakistan</span>, without regard to conflict-of-law principles.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>10. Contact Information</h2>
+        <p>
+          Questions about these Terms of Service may be sent to:
+        </p>
+        <div class="contact-box">
+          <strong>Developer / Business Name:</strong> <span class="placeholder">A-Tech Studios</span><br />
+          <strong>Support Email:</strong> <a href="mailto:info.nanotechhq@gmail.com"><span
+              class="placeholder">info.nanotechhq@gmail.com</span></a><br />
+          <strong>Application ID:</strong> <code>com.hisabkhata.khata_app</code>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 AG Book. All rights reserved.</span>
+    <span aria-hidden="true">&middot;</span>
+    <a href="../privacy-policy/">Privacy Policy</a>
+    <a href="./">Terms of Service</a>
+  </footer>
+</body>
+
+</html>
