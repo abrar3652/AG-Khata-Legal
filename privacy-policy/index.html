@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
-    content="Official Privacy Policy for AG Book, an offline-first business credit ledger and trade management application." />
+    content="Official Privacy Policy for AG Book, an offline-first business credit ledger with optional Google Sign-In and Google Drive app-data backup." />
   <title>Privacy Policy — AG Book</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -497,7 +497,7 @@
     <div class="meta-row">
       <span><strong>Application:</strong> AG Book</span>
       <span><strong>Effective Date:</strong> December 16, 2026</span>
-      <span><strong>Last Updated:</strong> December 16, 2026</span>
+      <span><strong>Last Updated:</strong> December 26, 2026</span>
     </div>
   </div>
 
@@ -506,14 +506,15 @@
       <h2 class="toc-title">On This Page</h2>
       <ul class="toc-list">
         <li><a href="#overview">1. Overview &amp; Core Principle</a></li>
-        <li><a href="#data-collection">2. Information We Do Not Collect</a></li>
-        <li><a href="#local-storage">3. Local On-Device Storage</a></li>
-        <li><a href="#permissions">4. App Permissions &amp; Services</a></li>
-        <li><a href="#sharing">5. User-Initiated Sharing</a></li>
-        <li><a href="#retention">6. Data Security &amp; Deletion</a></li>
-        <li><a href="#children">7. Children's Privacy</a></li>
-        <li><a href="#policy-changes">8. Changes to This Policy</a></li>
-        <li><a href="#contact">9. Contact Us</a></li>
+        <li><a href="#data-collection">2. Information We Access &amp; Collect</a></li>
+        <li><a href="#google-apis">3. Google Sign-In, Drive Backup &amp; Limited Use</a></li>
+        <li><a href="#local-storage">4. Local On-Device Storage</a></li>
+        <li><a href="#permissions">5. App Permissions &amp; Services</a></li>
+        <li><a href="#sharing">6. User-Initiated Sharing</a></li>
+        <li><a href="#retention">7. Data Security, Retention &amp; Deletion</a></li>
+        <li><a href="#children">8. Children's Privacy</a></li>
+        <li><a href="#policy-changes">9. Changes to This Policy</a></li>
+        <li><a href="#contact">10. Contact Us</a></li>
       </ul>
     </aside>
 
@@ -521,47 +522,110 @@
       <div class="summary-box">
         <h2>Plain-Language Summary</h2>
         <p>
-          <strong>AG Book</strong> is an offline-first ledger application. Your ledgers, party contacts, deal amounts,
-          and PDF statements stay privately on your device. We do not require an account, do not run analytics or
-          third-party advertisements, and do not collect, sell, or upload your financial records to any external server.
+          <strong>AG Book</strong> is an offline-first ledger application. Your ledgers, party records, deal amounts,
+          and PDF statements are stored locally on your device by default. If you optionally connect your Google
+          account, we use Google Sign-In only to authenticate you and store backup copies in your own hidden Google
+          Drive app-data folder. We do not run ads, do not sell your data, and do not access any other files in your
+          Google Drive.
         </p>
       </div>
 
       <section id="overview">
         <h2>1. Overview &amp; Core Principle</h2>
         <p>
-          This Privacy Policy describes how <span class="placeholder">A-Tech Studios</span> ("we",
-          "our", or "us") handles information in connection with the <strong>AG Book</strong> mobile and desktop
-          application (the "App").
+          This Privacy Policy describes how <strong>A-Tech Studios</strong> ("we", "our", or "us") collects, uses,
+          stores, protects, and deletes information in connection with the <strong>AG Book</strong> application (the
+          "App").
         </p>
         <p>
           We designed AG Book so that traders, shopkeepers, and businesses retain full custody of their financial
-          records without needing to transmit sensitive party balances over the internet.
+          records. Core bookkeeping works fully offline without requiring an account, while optional Google Sign-In and
+          Google Drive backup give users a private way to protect their data against device loss.
         </p>
       </section>
 
       <section id="data-collection">
-        <h2>2. Information We Do Not Collect</h2>
-        <p>In Version 1.0 of the App, we operate with zero user-data collection on developer servers:</p>
+        <h2>2. Information We Access &amp; Collect</h2>
+        <p>AG Book handles data in two ways depending on the features you choose to use:</p>
         <ul>
-          <li><strong>No Account Registration:</strong> We do not ask for your name, email address, password, or phone
-            number to use the App.</li>
-          <li><strong>No Cloud Upload of Ledger Data:</strong> Your Khata books, party names, phone numbers, transaction
-            histories, Mandi calculations, After Report adjustments, and payment records are never uploaded to our
-            servers.</li>
-          <li><strong>No Analytics or Crash Tracking SDKs:</strong> We do not embed third-party behavioral analytics,
-            tracking pixels, or device fingerprinting libraries.</li>
-          <li><strong>No Advertising SDKs:</strong> Version 1.0 contains no advertisements and does not share
-            identifiers with ad networks.</li>
+          <li><strong>Business &amp; Ledger Data (Local Only by Default):</strong> Books, party names, optional phone
+            numbers and notes, deal entries, split payments, due dates, After Report adjustments, and app preferences
+            (language, theme, and display settings) are stored locally on your device. This data is never uploaded to
+            developer-operated servers.</li>
+          <li><strong>Optional Google Account Information (Only If You Sign In):</strong> If you choose to connect a
+            Google account using Google Sign-In (powered by Firebase Authentication), the App receives basic profile
+            information from Google — specifically your <strong>name</strong>, <strong>email address</strong>,
+            <strong>profile photo URL</strong>, and <strong>unique account identifier</strong> — solely to display your
+            signed-in status and associate backups with your own Google account.</li>
+          <li><strong>What We Do Not Collect or Use:</strong> We do not run third-party advertising SDKs, do not embed
+            behavioral analytics or ad-tracking pixels, do not collect device contact lists or location data, and do
+            not sell, rent, or broker personal or financial information.</li>
+        </ul>
+      </section>
+
+      <section id="google-apis">
+        <h2>3. Google Sign-In, Google Drive Backup &amp; Limited Use</h2>
+        <p>
+          When you voluntarily sign in with Google to enable backup and restore, the App requests the narrowest
+          necessary Google OAuth scopes:
+        </p>
+        <div class="data-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Google Data / Scope</th>
+                <th>How AG Book Uses It</th>
+                <th>Who Can Access It?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Google Sign-In / Basic Profile</strong><br />(<code>openid</code>, <code>email</code>,
+                  <code>profile</code>)
+                </td>
+                <td>Authenticates your session via Firebase Authentication and displays your signed-in account name and
+                  email inside Settings.</td>
+                <td>Only you inside the App and Firebase Authentication / Google Cloud Identity for session
+                  verification.</td>
+              </tr>
+              <tr>
+                <td><strong>Google Drive App Data Folder</strong><br />(<code>https://www.googleapis.com/auth/drive.appdata</code>)
+                </td>
+                <td>Creates, reads, updates, and restores AG Book backup snapshots (your local database and app
+                  preferences) inside the hidden, app-specific <code>appDataFolder</code> in your own Google Drive.
+                </td>
+                <td>Only you via AG Book. <strong>AG Book cannot view, list, read, modify, or delete any other files,
+                    folders, or documents in your Google Drive.</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Google API Services User Data Policy — Limited Use Disclosure</h3>
+        <p>
+          <strong>AG Book's use and transfer to any other app of information received from Google APIs will adhere to
+            the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank"
+              rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use
+            requirements.</strong>
+        </p>
+        <ul>
+          <li>We use Google user data strictly to provide and improve the user-facing authentication, backup, and
+            restore features you explicitly activate.</li>
+          <li>We do <strong>not</strong> transfer Google user data to third parties except as necessary to provide
+            these user-facing features, comply with applicable law, or protect against security abuse.</li>
+          <li>We do <strong>not</strong> use or transfer Google user data for serving advertisements, retargeting,
+            creditworthiness evaluation, data brokering, or training generalized artificial intelligence / machine
+            learning models.</li>
+          <li>We do <strong>not</strong> allow humans to read your Google Drive backup contents; backups travel
+            directly between your device and your own Google Drive over encrypted HTTPS connections.</li>
         </ul>
       </section>
 
       <section id="local-storage">
-        <h2>3. Local On-Device Storage</h2>
+        <h2>4. Local On-Device Storage</h2>
         <p>
           All business data you enter into AG Book — including ledger books, customer/supplier party names, optional
           phone numbers and notes, deal entries, split payments, due dates, and your language/theme preferences — is
-          stored exclusively in a local SQLite database inside the App's private sandbox storage on your device.
+          stored in a local SQLite database inside the App's private sandbox storage on your device.
         </p>
         <p>
           To protect your local data against corruption or accidental loss during app upgrades, the App also maintains
@@ -571,7 +635,7 @@
       </section>
 
       <section id="permissions">
-        <h2>4. App Permissions &amp; Platform Services</h2>
+        <h2>5. App Permissions &amp; Platform Services</h2>
         <p>
           The App requests only limited system permissions strictly necessary for its features:
         </p>
@@ -594,24 +658,32 @@
                 <td>No. All reminder scheduling happens locally on your device.</td>
               </tr>
               <tr>
-                <td><strong>Network Access &amp; Google Play In-App Updates</strong><br />(<code>INTERNET</code>, Google
-                  Play Core)</td>
-                <td>Allows the App to query Google Play Services when you are online to check whether a newer critical
-                  version of the App is available and enforce update readiness.</td>
-                <td>Only standard Google Play version check requests handled by Google Play Services. Your Khata ledger
-                  data is never transmitted.</td>
+                <td><strong>Network Access</strong><br />(<code>INTERNET</code>)</td>
+                <td>Used for Google Play In-App Updates checks when online and, only if you sign in, for optional
+                  Google Sign-In / Firebase Authentication and Google Drive <code>appDataFolder</code> backup &amp;
+                  restore.</td>
+                <td>Only for Google Play update checks and, when enabled by you, Google Sign-In and backups to your own
+                  Google Drive.</td>
+              </tr>
+              <tr>
+                <td><strong>Google Play Core (In-App Updates)</strong></td>
+                <td>Checks Google Play Services when online to detect newer required versions of the App and ensure
+                  update readiness.</td>
+                <td>Only standard Google Play version check requests handled by Google Play Services. Ledger data is
+                  never transmitted for update checks.</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p>
-          Google Play Services operates under <a href="https://policies.google.com/privacy" target="_blank"
-            rel="noopener noreferrer">Google's Privacy Policy</a>.
+          Google Play Services, Firebase Authentication, and Google Drive operate under <a
+            href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy
+            Policy</a>.
         </p>
       </section>
 
       <section id="sharing">
-        <h2>5. User-Initiated Sharing &amp; External Actions</h2>
+        <h2>6. User-Initiated Sharing &amp; External Actions</h2>
         <p>
           AG Book lets you intentionally initiate actions with outside apps when you tap specific buttons:
         </p>
@@ -625,20 +697,30 @@
       </section>
 
       <section id="retention">
-        <h2>6. Data Security &amp; Deletion</h2>
+        <h2>7. Data Security, Retention &amp; Deletion</h2>
         <ul>
-          <li><strong>Device Backup Restriction:</strong> Unencrypted automatic system cloud backup is
-            disabled/restricted where configured so your private ledger database is not exposed unintentionally.</li>
-          <li><strong>How to Delete Your Data:</strong> Because all records reside locally on your device, you can
-            delete individual entries, deals, parties, or books inside the App at any time, or permanently erase all
-            local app data by clearing the App's storage in your device Settings or uninstalling the App.</li>
+          <li><strong>Encryption in Transit:</strong> Any optional communication with Firebase Authentication, Google
+            Sign-In, Google Drive, or Google Play Services uses encrypted HTTPS/TLS connections.</li>
+          <li><strong>Local Storage &amp; Backup Controls:</strong> Local database files remain inside the App's
+            private device storage sandbox. You retain full control over whether to keep data solely on your device or
+            create backups in your own Google Drive.</li>
+          <li><strong>How to Retain or Delete Local Data:</strong> Local data stays on your device until you remove
+            it. You can delete individual entries, deals, parties, or books inside the App at any time, or permanently
+            erase all local app data by clearing the App's storage in your device Settings or uninstalling the App.
+          </li>
+          <li><strong>How to Disconnect Google &amp; Delete Cloud Backups:</strong> You can sign out anytime inside
+            the App's Settings. To revoke AG Book's Google account access, visit your <a
+              href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account
+              Permissions</a> page and remove AG Book. To delete hidden backup files from your Google Drive, open
+            Google Drive &rarr; <strong>Settings</strong> &rarr; <strong>Manage Apps</strong> &rarr; find <strong>AG
+              Book</strong> &rarr; select <strong>Delete hidden app data</strong>.</li>
           <li><strong>Exported Files:</strong> Any PDFs or receipt images you export or share to third-party apps (such
             as WhatsApp or Downloads) remain governed by your device storage and those third-party services.</li>
         </ul>
       </section>
 
       <section id="children">
-        <h2>7. Children's Privacy</h2>
+        <h2>8. Children's Privacy</h2>
         <p>
           AG Book is a business accounting and trade ledger tool intended for commercial and adult bookkeeping use. It
           is not directed to children under the age of 13 (or the minimum digital consent age in your jurisdiction), and
@@ -647,22 +729,24 @@
       </section>
 
       <section id="policy-changes">
-        <h2>8. Changes to This Policy</h2>
+        <h2>9. Changes to This Policy</h2>
         <p>
-          We may update this Privacy Policy from time to time to reflect improvements to the App or changes in legal requirements. Any updates will be posted on this page with a revised "Last Updated" date, and material changes will be communicated clearly within the App.
+          We may update this Privacy Policy from time to time to reflect improvements to the App, platform policy
+          updates, or changes in legal requirements. Any updates will be posted on this page with a revised "Last
+          Updated" date, and material changes will be communicated clearly within the App.
         </p>
       </section>
 
       <section id="contact">
-        <h2>9. Contact Us</h2>
+        <h2>10. Contact Us</h2>
         <p>
-          If you have any questions, privacy inquiries, or requests regarding this Privacy Policy or AG Book, please
-          contact us:
+          If you have any questions, privacy inquiries, or data-deletion requests regarding this Privacy Policy or AG
+          Book, please contact us:
         </p>
         <div class="contact-box">
-          <strong>Developer / Business Name:</strong> <span class="placeholder">A-Tech Studios</span><br />
-          <strong>Support Email:</strong> <a href="mailto:info.nanotechhq@gmail.com"><span
-              class="placeholder">info.nanotechhq@gmail.com</span></a>
+          <strong>Developer / Business Name:</strong> A-Tech Studios<br />
+          <strong>Support Email:</strong> <a href="mailto:info.nanotechhq@gmail.com">info.nanotechhq@gmail.com</a><br />
+          <strong>Application Home Page:</strong> <a href="../">AG Book Official Page</a>
         </div>
       </section>
     </article>
